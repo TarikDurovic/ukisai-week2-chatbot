@@ -16,7 +16,7 @@ UkisAI proizvodi uključuju:
 
 ## UkisAI objava 25. januara 2026.
 
-UkisAI je 25. januara 2026. objavio sadržaj vezan za AI edukaciju, akademiju, bootcamp i razvoj AI asistenata.
+UkisAI je 25. januara 2026. objavio TrueStay.
 
 ## Predsednik Amerike
 
